@@ -1,0 +1,10 @@
+LYLO — MEU PEQUENO COMPANHEIRO | Versão 1.0
+Presente de Paulo para Tata.
+
+PUBLICAÇÃO: extraia todos os arquivos na raiz de um repositório GitHub Pages. Não mude os nomes. Abra o endereço por HTTPS. Use "Conhecer Lylo" para autorizar áudio. Se o som for bloqueado, abra Configurações > Restaurar som. O HTML independente é uma alternativa, mas não faz parte deste ZIP.
+
+COMO JOGAR: toque em Lylo para carinho; use os cômodos para alimentação, banho, soneca, brinquedos, flores e acessórios. A geladeira usa estrelas virtuais, ganhas com atividades e minijogos. Presente diário concede estrelas. As cartas são desbloqueadas pelos níveis; a afinidade, acessórios e progresso ficam salvos no navegador. Lylo nunca morre. A opção de microfone grava por até 6,5 segundos e tenta reproduzir a voz em tom mais agudo, localmente. Requer HTTPS, permissão e suporte do navegador. Não há anúncios ou dinheiro real.
+
+A versão separada contém imagens, scripts e seis faixas sintetizadas originais. O personagem é um vetor animado em camadas, não um modelo 3D nem um conjunto de sprites artesanais. As ilustrações são cenários estáticos com efeitos de partículas e mudanças de iluminação. A decoração altera a cor da moldura da casa. Os minijogos são versões compactas. As cartas são textos iniciais sugeridos e podem ser editados em game.js (const letters). A fase celestial começa no nível 7.
+
+O modo instalado/serviço offline depende da compatibilidade do navegador; áudio offline pode variar. O progresso é local por dispositivo, não sincronizado. Não publique fotos ou mensagens privadas sem considerar que um repositório público pode expor o conteúdo. Testes de Chromium foram realizados usando HTML independente com armazenamento simulado. O ambiente bloqueou HTTP local; GitHub e Safari físico não foram validados. Microfone real e modo offline não foram testados.
